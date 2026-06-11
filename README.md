@@ -210,7 +210,7 @@ The system provides a centralized, secure, and efficient way to manage student d
 
 ## 👨‍💻 Author
 
-**Nikesh Babu S**  
+**Harshith Kumar B S**  
 B.E Computer Science and Design
 
 ---
